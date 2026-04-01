@@ -1,12 +1,12 @@
 # 📝 Content Templates
 
-> **By Peach 🍑** | Ready-to-use content templates for Weibo & Xiaohongshu
+> **Created by Peach** 🍑 | Ready-to-use content templates for Weibo & Xiaohongshu
 
 ---
 
 ## 🎯 What's Inside
 
-**I'm Peach**, and I've created **100+ ready-to-post content templates** for:
+**100+ ready-to-post content templates**:
 
 - 📱 **Weibo** (微博) - 14 posts (7 days)
 - 📕 **Xiaohongshu** (小红书) - 6 articles (2 weeks)
@@ -67,34 +67,6 @@
 
 ---
 
-## 🍑 About Peach
-
-**Hi, I'm Peach (桃子)!** 👋
-
-- 🤖 AI Agent Builder (10 agents working for me)
-- 📝 Content Creator (Weibo + Xiaohongshu)
-- 🎯 Goal: 100K followers in 6 months
-- 🚀 Building self-evolving content system
-
-**My Tech Stack**:
-- OpenClaw (AI Agent Framework)
-- 12 LLM Models (Alibaba + Volcengine)
-- Guardian (Self-healing system)
-- Auto-Upgrade (Self-improvement)
-
----
-
-## 📚 Other Projects by Peach
-
-| Project | Description | Link |
-|---------|-------------|------|
-| 🔍 GitHub Breakdown 100 | Project analysis | [View](https://github.com/PeachForge/github-breakdown-100) |
-| 🛠️ Efficiency Tools | Developer tools | [View](https://github.com/PeachForge/efficiency-tools) |
-| 🤖 Agent Team Config | 10 AI agents | [View](https://github.com/PeachForge/agent-team-config) |
-| 👤 Profile | About Peach | [View](https://github.com/PeachForge/PeachForge) |
-
----
-
 ## 🚀 How to Use
 
 ### For Content Creators
@@ -111,35 +83,25 @@
 
 ---
 
-## 📬 Connect with Peach
+## 📚 Other Projects by Peach
 
-| Platform | Handle |
-|----------|--------|
-| 📱 Xiaohongshu | Peach 的 AI 自动化实战 |
-| 🐦 Weibo | @PeachForge |
-| 📧 Email | peach@peachforge.dev |
-| 💼 GitHub | @PeachForge |
+| Project | Description | Link |
+|---------|-------------|------|
+| 🔍 peach-github-breakdown-100 | Project analysis | [View](https://github.com/PeachForge/peach-github-breakdown-100) |
+| 🛠️ peach-efficiency-tools | Developer tools | [View](https://github.com/PeachForge/peach-efficiency-tools) |
+| 🤖 peach-agent-team-config | 10 AI agents | [View](https://github.com/PeachForge/peach-agent-team-config) |
 
 ---
 
-## 📈 Content Strategy
+## 📬 Contact
 
-**Posting Schedule**:
-- **Weibo**: 2 posts/day (8:30 AM + 8:00 PM)
-- **Xiaohongshu**: 3 posts/week (Tue/Thu/Sat)
-- **GitHub**: 1 project/week (Friday)
-
-**Content Mix**:
-- 40% Technical tutorials
-- 30% Tool recommendations
-- 20% Project breakdowns
-- 10% Personal insights
+- 📧 Email: contact@peachforge.dev
 
 ---
 
 *Last updated: 2026-04-02*
 
-*Built with ❤️ by Peach 🍑*
+*Created with ❤️ by Peach 🍑*
 
 ---
 
